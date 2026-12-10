@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://currency-agent.local/catalogs/currency/v1/catalog.json",
+  "catalogId": "https://currency-agent.local/catalogs/currency/v1/catalog.json",
+  "protocolVersion": "1.0",
+  "title": "KINCHA Currency Data Components",
+  "description": "Дополнительные компоненты KINCHA для визуализации справочных курсов и их динамики.",
+  "components": {
+    "CurrencyRatesTable": {
+      "type": "object",
+      "description": "Отображает массив валют и их курсы к рублю в виде таблицы.",
+      "properties": {
+        "component": { "const": "CurrencyRatesTable" },
+        "rows": {
+          "$ref": "common_types.json#/$defs/DynamicValue",
+          "description": "Массив курсов: code, name, rate_rub, date."
+        }
+      },
+      "required": ["component", "rows"]
+    },
+    "RateHistoryChart": {
+      "type": "object",
+      "description": "Строит линейный график временного ряда курса валюты к RUB.",
+      "properties": {
+        "component": { "const": "RateHistoryChart" },
+        "points": {
+          "$ref": "common_types.json#/$defs/DynamicValue",
+          "description": "Массив точек временного ряда: date, rate."
+        },
+        "currency": {
+          "$ref": "common_types.json#/$defs/DynamicString",
+          "description": "ISO-код валюты, например EUR."
+        }
+      },
+      "required": ["component", "points", "currency"]
+    }
+  },
+  "$defs": {
+    "anyComponent": {
+      "oneOf": [
+        { "$ref": "#/components/CurrencyRatesTable" },
+        { "$ref": "#/components/RateHistoryChart" }
+      ],
+      "discriminator": { "propertyName": "component" }
+    },
+    "anyFunction": { "not": {} }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "currencies": [
+    {"code": "USD", "name_ru": "Доллар США", "name_en": "US Dollar", "symbol": "$"},
+    {"code": "EUR", "name_ru": "Евро", "name_en": "Euro", "symbol": "€"},
+    {"code": "GBP", "name_ru": "Фунт стерлингов", "name_en": "Pound Sterling", "symbol": "£"},
+    {"code": "CNY", "name_ru": "Китайский юань", "name_en": "Chinese Yuan", "symbol": "¥"},
+    {"code": "JPY", "name_ru": "Японская иена", "name_en": "Japanese Yen", "symbol": "¥"},
+    {"code": "CHF", "name_ru": "Швейцарский франк", "name_en": "Swiss Franc", "symbol": "Fr"},
+    {"code": "PLN", "name_ru": "Польский злотый", "name_en": "Polish Zloty", "symbol": "zł"},
+    {"code": "TRY", "name_ru": "Турецкая лира", "name_en": "Turkish Lira", "symbol": "₺"},
+    {"code": "KZT", "name_ru": "Казахстанский тенге", "name_en": "Kazakhstani Tenge", "symbol": "₸"},
+    {"code": "INR", "name_ru": "Индийская рупия", "name_en": "Indian Rupee", "symbol": "₹"},
+    {"code": "CAD", "name_ru": "Канадский доллар", "name_en": "Canadian Dollar", "symbol": "C$"},
+    {"code": "AUD", "name_ru": "Австралийский доллар", "name_en": "Australian Dollar", "symbol": "A$"},
+    {"code": "BRL", "name_ru": "Бразильский реал", "name_en": "Brazilian Real", "symbol": "R$"},
+    {"code": "SEK", "name_ru": "Шведская крона", "name_en": "Swedish Krona", "symbol": "kr"},
+    {"code": "NOK", "name_ru": "Норвежская крона", "name_en": "Norwegian Krone", "symbol": "kr"},
+    {"code": "DKK", "name_ru": "Датская крона", "name_en": "Danish Krone", "symbol": "kr"},
+    {"code": "CZK", "name_ru": "Чешская крона", "name_en": "Czech Koruna", "symbol": "Kč"},
+    {"code": "HUF", "name_ru": "Венгерский форинт", "name_en": "Hungarian Forint", "symbol": "Ft"},
+    {"code": "KRW", "name_ru": "Южнокорейская вона", "name_en": "South Korean Won", "symbol": "₩"},
+    {"code": "AED", "name_ru": "Дирхам ОАЭ", "name_en": "UAE Dirham", "symbol": "د.إ"},
+    {"code": "RUB", "name_ru": "Российский рубль", "name_en": "Russian Ruble", "symbol": "₽"}
+  ]
+}
